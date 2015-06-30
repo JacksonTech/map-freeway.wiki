@@ -27,17 +27,17 @@ A gritty urban map for the Unvanquished project.
 ![Screenshot](raw/screenshots/screenshots/freeway11.jpg)
 
 # Older Screenshots (newest first)
-* [Freeway 10](./raw/screenshots/screenshots/freeway10.jpg)
-* [Freeway 9](./raw/screenshots/screenshots/freeway9.jpg)
-* [Freeway 8](./raw/screenshots/screenshots/freeway8.jpg)
-* [Freeway 7](./raw/screenshots/screenshots/freeway7.jpg)
-* [Freeway 6](./raw/screenshots/screenshots/freeway6.jpg)
-* [Freeway 5](./raw/screenshots/screenshots/freeway5.jpg)
-* [Freeway 4](./raw/screenshots/screenshots/freeway4.jpg)
-* [Freeway 3](./raw/screenshots/screenshots/freeway3.jpg)
-* [Freeway 2](./raw/screenshots/screenshots/freeway2.jpg)
-* [Freeway 1](./raw/screenshots/screenshots/freeway1.jpg)
-* [Freeway 0](./raw/screenshots/screenshots/freeway0.jpg)
+* [Freeway 10](../raw/screenshots/screenshots/freeway10.jpg)
+* [Freeway 9](../raw/screenshots/screenshots/freeway9.jpg)
+* [Freeway 8](../raw/screenshots/screenshots/freeway8.jpg)
+* [Freeway 7](../raw/screenshots/screenshots/freeway7.jpg)
+* [Freeway 6](../raw/screenshots/screenshots/freeway6.jpg)
+* [Freeway 5](../raw/screenshots/screenshots/freeway5.jpg)
+* [Freeway 4](../raw/screenshots/screenshots/freeway4.jpg)
+* [Freeway 3](../raw/screenshots/screenshots/freeway3.jpg)
+* [Freeway 2](../raw/screenshots/screenshots/freeway2.jpg)
+* [Freeway 1](../raw/screenshots/screenshots/freeway1.jpg)
+* [Freeway 0](../raw/screenshots/screenshots/freeway0.jpg)
 
 # Q3map2 compilation flags
 ## FAST (testing):
