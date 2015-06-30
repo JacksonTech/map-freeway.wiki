@@ -4,7 +4,7 @@ Freeway, an urban map for the Unvanquished project.
 [Alpha 1](https://jacksontech.net/map-freeway_a1.pk3)
 
 # Screenshots (most recent first)
-![Screenshot](/../screenshots/screenshots/freeway11.jpg?raw=true)
+![Screenshot](/raw/screenshots/screenshots/freeway11.jpg)
 
 # Q3map2 compilation flags
 ## FAST (testing):
